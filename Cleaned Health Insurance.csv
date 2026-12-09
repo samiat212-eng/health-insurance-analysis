@@ -1,0 +1,590 @@
+PatientID,Age,Gender,BMI,Children,Smoker,Region,BloodPressure,Cholesterol,Charges,Age group,BP category,BMI category,Cholesterol category
+PT2344,40,Female,17.8,0,Yes,Northwest,107,274,20079.00,Matured Adults,Normal,Underweight,High
+PT2360,41,Null,16.0,4,Yes,Southwest,108,222,16925.98,Matured Adults,Normal,Underweight,Elevated
+PT2285,19,Female,19.2,3,No,Northeast,95,158,6098.82,Teenagers,Normal,Healthy Weight,Normal
+PT2202,53,Female,21.8,1,Yes,Null,149,225,20537.66,Old Adults,High stage 2,Healthy Weight,Elevated
+PT2548,25,Female,33.0,0,No,Northwest,0,151,4906.91,Young Adults,Not given,Obese,Normal
+PT2129,28,Female,35.9,3,Yes,Southeast,143,163,19391.09,Adults,High stage 2,Obese,Normal
+PT2046,23,Female,26.0,2,Yes,Southwest,146,154,18463.03,Young Adults,High stage 2,Overweight,Normal
+PT2268,32,Female,20.3,4,Yes,Northeast,167,276,21301.84,Adults,High stage 2,Healthy Weight,High
+PT2138,61,Male,35.0,2,Yes,Southwest,166,266,22400.16,Old Adults,High stage 2,Obese,High
+PT2539,74,Female,29.6,0,Yes,Southeast,150,182,22025.91,Old Adults,High stage 2,Overweight,Normal
+PT2244,52,Male,38.2,1,No,Southeast,156,232,8621.76,Old Adults,High stage 2,Obese,Elevated
+PT2458,44,Male,39.7,0,Yes,Northwest,146,224,19183.65,Matured Adults,High stage 2,Obese,Elevated
+PT2136,57,Female,39.9,1,Yes,Northwest,95,252,21859.65,Old Adults,Normal,Obese,High
+PT2077,74,Male,36.1,1,No,Southwest,140,156,7143.20,Old Adults,High stage 2,Obese,Normal
+PT2050,22,Male,43.2,5,Yes,Southeast,100,305,21260.69,Young Adults,Normal,Obese,High
+PT2527,47,Female,37.9,3,Yes,Northeast,147,301,22188.74,Old Adults,High stage 2,Obese,High
+PT2094,61,Male,43.2,0,No,Southwest,100,291,10972.58,Old Adults,Normal,Obese,High
+PT2092,37,Male,18.8,3,No,Southwest,165,275,6878.54,Matured Adults,High stage 2,Healthy Weight,High
+PT2242,0,Female,38.6,0,No,Southeast,167,164,9948.99,No Age,High stage 2,Obese,Normal
+PT2087,69,Female,31.5,3,Yes,Southwest,144,185,21883.36,Old Adults,High stage 2,Obese,Normal
+PT2302,39,Male,44.1,0,No,Southeast,116,0,9969.76,Matured Adults,Normal,Obese,Not Given
+PT2188,0,Female,44.5,2,No,Southeast,145,220,7958.57,No Age,High stage 2,Obese,Elevated
+PT2335,56,Null,21.6,5,Yes,Southwest,95,305,19582.04,Old Adults,Normal,Healthy Weight,High
+PT2154,57,Female,16.4,0,Yes,Southeast,128,177,17903.27,Old Adults,Elevated,Underweight,Normal
+PT2109,52,Female,20.8,2,No,Southwest,93,311,7180.41,Old Adults,Normal,Healthy Weight,High
+PT2550,30,Male,16.1,0,No,Northwest,118,161,5757.06,Adults,Normal,Underweight,Normal
+PT2334,62,Female,22.5,3,Null,Northeast,113,224,18195.70,Old Adults,Normal,Healthy Weight,Elevated
+PT2012,61,Female,23.5,3,No,Southeast,92,268,7926.39,Old Adults,Normal,Healthy Weight,High
+PT2164,20,Male,25.1,5,No,Southeast,0,0,6413.60,Young Adults,Not given,Overweight,Not Given
+PT2492,72,Female,22.2,4,Null,Northwest,153,297,11856.36,Old Adults,High stage 2,Healthy Weight,High
+PT2468,61,Female,18.4,2,Yes,Null,173,284,21333.01,Old Adults,High stage 2,Underweight,High
+PT2297,65,Female,23.1,5,No,Northwest,142,176,8148.97,Old Adults,High stage 2,Healthy Weight,Normal
+PT2343,52,Female,44.1,5,No,Southeast,121,165,7750.15,Old Adults,Elevated,Obese,Normal
+PT2576,18,Female,17.2,0,No,Southeast,174,217,4473.82,Teenagers,High stage 2,Underweight,Elevated
+PT2374,26,Female,42.3,0,Yes,Northwest,162,179,20590.51,Adults,High stage 2,Obese,Normal
+PT2123,74,Female,0.0,2,Yes,Southeast,119,180,19363.17,Old Adults,Normal,Not Given,Normal
+PT2352,45,Female,20.7,4,Yes,Northeast,135,173,19125.52,Matured Adults,High stage 1,Healthy Weight,Normal
+PT2195,29,Female,24.8,0,No,Southwest,103,159,4191.67,Adults,Normal,Healthy Weight,Normal
+PT2068,61,Female,29.7,0,No,Northeast,154,287,8107.83,Old Adults,High stage 2,Overweight,High
+PT2224,73,Female,38.6,4,No,Southeast,128,197,8931.35,Old Adults,Elevated,Obese,Normal
+PT2258,28,Female,17.3,4,Yes,Northwest,147,174,20415.82,Adults,High stage 2,Underweight,Normal
+PT2419,43,Male,27.4,5,Null,Southwest,132,158,0.00,Matured Adults,High stage 1,Overweight,Normal
+PT2286,57,Male,42.5,4,Yes,Northeast,169,175,21351.74,Old Adults,High stage 2,Obese,Normal
+PT2043,31,Female,24.1,0,No,Southeast,108,214,6144.50,Adults,Normal,Healthy Weight,Elevated
+PT2411,19,Male,34.8,0,Yes,Southwest,176,239,17217.96,Teenagers,High stage 2,Obese,Elevated
+PT2589,68,Male,17.0,5,No,Southwest,122,0,7948.61,Old Adults,Elevated,Underweight,Not Given
+PT2329,66,Female,15.9,5,Yes,Northwest,129,153,19423.80,Old Adults,Elevated,Underweight,Normal
+PT2061,20,Male,21.5,0,Null,Southeast,138,171,16513.93,Young Adults,High stage 1,Healthy Weight,Normal
+PT2106,51,Female,29.0,2,No,Southwest,137,234,6717.31,Old Adults,High stage 1,Overweight,Elevated
+PT2546,58,Female,36.2,3,Yes,Northeast,150,193,21172.65,Old Adults,High stage 2,Obese,Normal
+PT2304,45,Male,39.8,0,No,Southwest,139,268,8711.14,Matured Adults,High stage 1,Obese,High
+PT2557,57,Male,31.4,2,No,Northeast,101,211,8383.19,Old Adults,Normal,Obese,Elevated
+PT2584,29,Null,27.8,0,Yes,Northwest,98,218,0.00,Adults,Normal,Overweight,Elevated
+PT2437,41,Male,34.9,4,Yes,Southeast,147,319,20608.00,Matured Adults,High stage 2,Obese,High
+PT2541,30,Female,23.3,4,No,Southwest,110,261,5999.49,Adults,Normal,Healthy Weight,High
+PT2200,61,Male,32.4,0,No,Southeast,141,284,10908.50,Old Adults,High stage 2,Obese,High
+PT2153,36,Male,33.8,3,Yes,Southeast,96,183,18693.18,Matured Adults,Normal,Obese,Normal
+PT2391,68,Female,30.1,1,No,Southeast,109,184,6622.09,Old Adults,Normal,Obese,Normal
+PT2332,70,Female,27.0,2,No,Southwest,170,310,11303.84,Old Adults,High stage 2,Overweight,High
+PT2570,19,Male,35.7,1,No,Southeast,169,317,8321.88,Teenagers,High stage 2,Obese,High
+PT2276,32,Male,0.0,0,Yes,Southeast,161,157,16888.35,Adults,High stage 2,Not Given,Normal
+PT2562,45,Male,20.4,2,No,Null,180,184,6831.94,Matured Adults,High stage 2,Healthy Weight,Normal
+PT2074,0,Female,38.0,4,No,Southeast,100,271,7382.51,No Age,Normal,Obese,High
+PT2451,24,Female,17.6,1,Yes,Southwest,97,201,17189.18,Young Adults,Normal,Underweight,Elevated
+PT2395,0,Female,24.6,1,Yes,Southeast,159,155,19151.48,No Age,High stage 2,Healthy Weight,Normal
+PT2321,28,Male,26.4,0,Yes,Southwest,161,242,18328.66,Adults,High stage 2,Overweight,High
+PT2069,51,Male,37.4,3,Yes,Northeast,123,210,20382.01,Old Adults,Elevated,Obese,Elevated
+PT2036,60,Male,39.5,4,No,Northwest,158,188,10140.52,Old Adults,High stage 2,Obese,Normal
+PT2004,32,Male,31.7,1,Yes,Southwest,108,288,17655.38,Adults,Normal,Obese,High
+PT2248,51,Male,15.6,0,No,Southwest,165,295,7126.75,Old Adults,High stage 2,Underweight,High
+PT2003,21,Male,18.7,1,No,Northeast,163,299,6662.04,Young Adults,High stage 2,Healthy Weight,High
+PT2356,40,Male,0.0,1,Yes,Southeast,122,211,16287.17,Matured Adults,Elevated,Not Given,Elevated
+PT2495,56,Male,43.5,3,No,Southwest,167,226,9682.45,Old Adults,High stage 2,Obese,Elevated
+PT2143,64,Male,38.3,4,Yes,Northeast,154,246,23656.24,Old Adults,High stage 2,Obese,High
+PT2184,27,Female,34.9,5,Null,Northwest,149,262,22011.18,Adults,High stage 2,Obese,High
+PT2556,69,Female,21.3,5,No,Northwest,175,259,12177.92,Old Adults,High stage 2,Healthy Weight,High
+PT2292,39,Female,20.7,4,No,Null,91,240,5378.88,Matured Adults,Normal,Healthy Weight,High
+PT2086,48,Male,35.1,0,No,Northwest,99,203,6507.81,Old Adults,Normal,Obese,Elevated
+PT2376,50,Female,30.7,2,No,Southwest,95,304,7502.33,Old Adults,Normal,Obese,High
+PT2591,32,Female,34.9,1,No,Southeast,108,249,7904.91,Adults,Normal,Obese,High
+PT2326,0,Female,43.8,1,Yes,Southwest,154,202,19709.82,No Age,High stage 2,Obese,Elevated
+PT2317,42,Male,16.6,3,Yes,Northeast,146,163,19856.53,Matured Adults,High stage 2,Underweight,Normal
+PT2501,33,Female,32.0,5,Yes,Southeast,176,175,22023.56,Adults,High stage 2,Obese,Normal
+PT2440,57,Male,0.0,3,Yes,Northeast,161,201,0.00,Old Adults,High stage 2,Not Given,Elevated
+PT2315,69,Male,34.5,5,Yes,Southeast,108,210,20581.53,Old Adults,Normal,Obese,Elevated
+PT2398,56,Male,17.4,4,Null,Null,90,198,18355.90,Old Adults,Normal,Underweight,Normal
+PT2372,30,Male,29.3,0,No,Southeast,169,164,6471.07,Adults,High stage 2,Overweight,Normal
+PT2287,51,Male,28.0,0,Yes,Northeast,129,238,18672.56,Old Adults,Elevated,Overweight,Elevated
+PT2284,18,Male,18.3,1,Yes,Southeast,145,201,17812.32,Teenagers,High stage 2,Underweight,Elevated
+PT2483,50,Female,39.6,1,Yes,Southeast,102,160,18320.70,Old Adults,Normal,Obese,Normal
+PT2095,18,Female,22.0,0,No,Southeast,106,0,4475.38,Teenagers,Normal,Healthy Weight,Not Given
+PT2261,46,Female,23.0,3,No,Northwest,93,219,6792.97,Old Adults,Normal,Healthy Weight,Elevated
+PT2595,48,Null,17.0,2,Yes,Southwest,176,204,19883.66,Old Adults,High stage 2,Underweight,Elevated
+PT2072,59,Female,35.8,4,Yes,Northwest,91,273,19979.98,Old Adults,Normal,Obese,High
+PT2289,27,Female,18.7,0,Yes,Southwest,163,223,17594.34,Adults,High stage 2,Healthy Weight,Elevated
+PT2502,65,Male,35.0,1,Yes,Southwest,99,281,21022.05,Old Adults,Normal,Obese,High
+PT2330,0,Female,20.3,1,Yes,Null,174,177,16872.24,No Age,High stage 2,Healthy Weight,Normal
+PT2044,47,Female,37.4,0,No,Null,0,320,8591.33,Old Adults,Not given,Obese,High
+PT2598,67,Female,22.2,0,No,Null,167,266,9107.20,Old Adults,High stage 2,Healthy Weight,High
+PT2314,24,Male,18.0,1,Yes,Southwest,149,306,18871.86,Young Adults,High stage 2,Underweight,High
+PT2233,59,Female,39.5,0,No,Southeast,129,303,7317.99,Old Adults,Elevated,Obese,High
+PT2518,0,Male,42.9,1,No,Northwest,171,180,10347.83,No Age,High stage 2,Obese,Normal
+PT2418,18,Female,42.3,1,Null,Southeast,102,193,17631.44,Teenagers,Normal,Obese,Normal
+PT2021,73,Female,33.4,1,No,Southeast,134,304,8546.49,Old Adults,High stage 1,Obese,High
+PT2183,47,Female,30.9,5,Yes,Northeast,134,298,20183.98,Old Adults,High stage 1,Obese,High
+PT2144,68,Null,15.8,0,Yes,Northeast,114,183,19793.18,Old Adults,Normal,Underweight,Normal
+PT2549,68,Female,39.7,5,No,Northeast,121,174,10505.98,Old Adults,Elevated,Obese,Normal
+PT2574,44,Null,35.7,3,No,Northeast,148,237,8210.08,Matured Adults,High stage 2,Obese,Elevated
+PT2382,61,Male,26.8,3,No,Southwest,140,208,0.00,Old Adults,High stage 2,Overweight,Elevated
+PT2545,42,Null,17.9,1,No,Southwest,148,296,8230.61,Matured Adults,High stage 2,Underweight,High
+PT2339,33,Female,18.3,2,Null,Southeast,101,256,6932.03,Adults,Normal,Underweight,High
+PT2379,69,Male,20.6,4,Yes,Southwest,108,300,22012.21,Old Adults,Normal,Healthy Weight,High
+PT2428,56,Male,42.8,2,No,Southwest,120,200,8458.28,Old Adults,Normal,Obese,Normal
+PT2565,19,Null,21.9,2,Yes,Northeast,120,237,17747.80,Teenagers,Normal,Healthy Weight,Elevated
+PT2503,46,Male,43.7,2,Yes,Southwest,156,165,22243.56,Old Adults,High stage 2,Obese,Normal
+PT2111,0,Male,20.8,0,Yes,Southeast,136,219,15802.91,No Age,High stage 1,Healthy Weight,Elevated
+PT2429,23,Male,38.5,5,Null,Southwest,178,292,20933.12,Young Adults,High stage 2,Obese,High
+PT2133,57,Male,37.1,1,No,Southeast,126,191,7439.48,Old Adults,Elevated,Obese,Normal
+PT2009,0,Male,19.6,3,No,Northeast,175,169,9669.71,No Age,High stage 2,Healthy Weight,Normal
+PT2058,71,Female,15.4,5,No,Southeast,145,191,8140.20,Old Adults,High stage 2,Underweight,Normal
+PT2288,25,Male,32.8,4,Yes,Northeast,149,301,21019.49,Young Adults,High stage 2,Obese,High
+PT2585,48,Female,43.1,4,Yes,Northeast,155,206,21637.90,Old Adults,High stage 2,Obese,Elevated
+PT2023,65,Male,37.2,3,No,Northwest,156,155,8997.65,Old Adults,High stage 2,Obese,Normal
+PT2336,30,Male,19.7,5,Yes,Southeast,170,313,22006.67,Adults,High stage 2,Healthy Weight,High
+PT2441,34,Male,32.7,2,No,Southeast,131,215,5487.49,Adults,High stage 1,Obese,Elevated
+PT2124,56,Male,20.8,0,Yes,Northwest,147,0,19827.84,Old Adults,High stage 2,Healthy Weight,Not Given
+PT2511,21,Male,23.9,3,Yes,Northwest,124,229,18557.73,Young Adults,Elevated,Healthy Weight,Elevated
+PT2140,46,Male,28.2,0,Yes,Southwest,149,210,19332.46,Old Adults,High stage 2,Overweight,Elevated
+PT2434,32,Female,17.0,4,Yes,Northwest,157,193,20260.06,Adults,High stage 2,Underweight,Normal
+PT2325,26,Male,0.0,1,No,Southeast,0,205,5965.40,Adults,Not given,Not Given,Elevated
+PT2150,62,Male,22.6,4,No,Null,137,217,7283.22,Old Adults,High stage 1,Healthy Weight,Elevated
+PT2055,53,Female,30.4,1,No,Northeast,174,316,9070.53,Old Adults,High stage 2,Obese,High
+PT2394,23,Male,20.4,0,Yes,Southwest,135,259,19237.61,Young Adults,High stage 1,Healthy Weight,High
+PT2348,43,Female,18.4,2,Yes,Southeast,152,202,17984.19,Matured Adults,High stage 2,Underweight,Elevated
+PT2425,44,Male,43.6,2,Yes,Null,0,160,21375.34,Matured Adults,Not given,Obese,Normal
+PT2018,59,Female,37.2,3,No,Southwest,140,0,8764.36,Old Adults,High stage 2,Obese,Not Given
+PT2586,31,Male,33.3,3,Null,Northeast,145,284,19615.91,Adults,High stage 2,Obese,High
+PT2544,74,Female,0.0,5,No,Northeast,121,202,10187.39,Old Adults,Elevated,Not Given,Elevated
+PT2093,43,Male,40.7,3,No,Northeast,118,189,6448.20,Matured Adults,Normal,Obese,Normal
+PT2512,48,Null,33.6,3,No,Northeast,0,216,8401.37,Old Adults,Not given,Obese,Elevated
+PT2161,59,Male,34.4,3,Yes,Northwest,155,229,20105.30,Old Adults,High stage 2,Obese,Elevated
+PT2404,61,Null,41.0,1,No,Southeast,119,308,8083.49,Old Adults,Normal,Obese,High
+PT2112,57,Male,22.9,0,No,Southeast,125,226,6235.31,Old Adults,Elevated,Healthy Weight,Elevated
+PT2151,41,Male,19.4,2,Yes,Southwest,119,195,18160.12,Matured Adults,Normal,Healthy Weight,Normal
+PT2062,50,Female,21.0,4,Yes,Northeast,123,172,17891.60,Old Adults,Elevated,Healthy Weight,Normal
+PT2187,40,Female,22.1,1,Yes,Northeast,111,318,17430.91,Matured Adults,Normal,Healthy Weight,High
+PT2513,38,Female,38.8,3,Yes,Northeast,116,309,19978.72,Matured Adults,Normal,Obese,High
+PT2597,66,Male,16.0,1,Yes,Null,175,155,20265.76,Old Adults,High stage 2,Underweight,Normal
+PT2377,40,Male,24.8,4,Yes,Northeast,176,212,19451.81,Matured Adults,High stage 2,Healthy Weight,Elevated
+PT2386,74,Male,16.4,1,No,Northwest,124,248,7304.01,Old Adults,Elevated,Underweight,High
+PT2540,51,Male,22.5,3,No,Southeast,122,318,6363.66,Old Adults,Elevated,Healthy Weight,High
+PT2227,42,Male,32.8,5,No,Southwest,142,290,8874.13,Matured Adults,High stage 2,Obese,High
+PT2117,20,Female,31.6,0,No,Southwest,103,168,4790.67,Young Adults,Normal,Obese,Normal
+PT2494,32,Female,35.2,2,No,Southwest,129,151,5713.41,Adults,Elevated,Obese,Normal
+PT2450,67,Female,38.1,0,Yes,Northwest,99,296,21588.44,Old Adults,Normal,Obese,High
+PT2022,25,Male,40.5,3,No,Southwest,129,171,5512.35,Young Adults,Elevated,Obese,Normal
+PT2367,55,Male,31.6,3,Yes,Northwest,162,262,21735.03,Old Adults,High stage 2,Obese,High
+PT2250,29,Female,17.5,0,Yes,Southeast,180,267,18960.51,Adults,High stage 2,Underweight,High
+PT2185,34,Male,21.9,2,No,Northwest,154,199,6416.45,Adults,High stage 2,Healthy Weight,Normal
+PT2019,48,Female,27.0,1,Yes,Northwest,146,191,18649.78,Old Adults,High stage 2,Overweight,Normal
+PT2552,24,Female,17.9,1,Yes,Null,168,281,18543.82,Young Adults,High stage 2,Underweight,High
+PT2042,26,Female,18.6,3,Yes,Northeast,175,211,18601.02,Adults,High stage 2,Healthy Weight,Elevated
+PT2220,52,Male,16.5,2,Yes,Northeast,95,198,19155.88,Old Adults,Normal,Underweight,Normal
+PT2103,29,Female,29.6,5,Yes,Northwest,140,163,17864.85,Adults,High stage 2,Overweight,Normal
+PT2482,54,Male,17.5,4,No,Northwest,121,302,8774.85,Old Adults,Elevated,Underweight,High
+PT2295,71,Female,25.6,0,Yes,Northwest,176,189,20336.26,Old Adults,High stage 2,Overweight,Normal
+PT2028,40,Female,39.3,5,Yes,Southeast,100,206,18664.47,Matured Adults,Normal,Obese,Elevated
+PT2368,25,Female,20.4,1,Yes,Northeast,118,214,17223.02,Young Adults,Normal,Healthy Weight,Elevated
+PT2041,52,Female,30.2,1,No,Southeast,161,201,9232.00,Old Adults,High stage 2,Obese,Elevated
+PT2590,58,Null,39.3,0,No,Southwest,177,158,8869.38,Old Adults,High stage 2,Obese,Normal
+PT2120,0,Male,22.6,2,Null,Southwest,121,197,4942.02,No Age,Elevated,Healthy Weight,Normal
+PT2280,32,Female,19.4,4,No,Southwest,111,154,7276.74,Adults,Normal,Healthy Weight,Normal
+PT2387,50,Male,25.7,4,Yes,Northwest,0,158,21987.16,Old Adults,Not given,Overweight,Normal
+PT2554,50,Male,0.0,4,Yes,Northeast,0,163,21700.34,Old Adults,Not given,Not Given,Normal
+PT2186,66,Female,39.8,4,No,Null,0,233,9196.69,Old Adults,Not given,Obese,Elevated
+PT2455,37,Male,22.5,3,No,Southeast,129,201,4995.25,Matured Adults,Elevated,Healthy Weight,Elevated
+PT2272,60,Male,22.5,4,Yes,Northeast,110,245,20774.76,Old Adults,Normal,Healthy Weight,High
+PT2313,27,Male,21.0,4,Yes,Null,110,0,19588.49,Adults,Normal,Healthy Weight,Not Given
+PT2246,54,Null,27.1,4,No,Northwest,0,276,8148.12,Old Adults,Not given,Overweight,High
+PT2173,25,Male,16.0,5,Yes,Southeast,151,175,18107.96,Young Adults,High stage 2,Underweight,Normal
+PT2006,22,Male,16.8,1,No,Southwest,130,269,5664.69,Young Adults,High stage 1,Underweight,High
+PT2587,51,Female,30.3,2,No,Null,0,272,7263.91,Old Adults,Not given,Obese,High
+PT2420,30,Female,35.7,0,No,Northwest,163,260,8737.27,Adults,High stage 2,Obese,High
+PT2594,37,Female,24.4,1,Yes,Southwest,93,192,16151.83,Matured Adults,Normal,Healthy Weight,Normal
+PT2566,0,Female,18.1,2,No,Southeast,136,166,6397.84,No Age,High stage 1,Underweight,Normal
+PT2096,58,Female,0.0,0,Yes,Northeast,128,284,21390.62,Old Adults,Elevated,Not Given,High
+PT2533,48,Male,19.0,3,No,Southwest,114,237,6787.05,Old Adults,Normal,Healthy Weight,Elevated
+PT2491,68,Male,24.0,4,Yes,Northeast,98,214,20792.15,Old Adults,Normal,Healthy Weight,Elevated
+PT2361,21,Male,36.3,0,Yes,Null,91,320,20196.02,Young Adults,Normal,Obese,High
+PT2155,52,Null,0.0,2,Yes,Northwest,116,243,20215.79,Old Adults,Normal,Not Given,High
+PT2065,64,Male,34.3,0,Null,Southwest,179,279,8675.92,Old Adults,High stage 2,Obese,High
+PT2388,0,Male,41.2,3,No,Northeast,136,222,0.00,No Age,High stage 1,Obese,Elevated
+PT2115,65,Male,39.7,1,Yes,Northwest,131,231,19814.34,Old Adults,High stage 1,Obese,Elevated
+PT2146,34,Female,0.0,4,Yes,Southwest,108,215,18388.65,Adults,Normal,Not Given,Elevated
+PT2599,53,Female,26.6,2,No,Northeast,125,256,6793.45,Old Adults,Elevated,Overweight,High
+PT2176,68,Female,15.9,4,Yes,Southeast,150,162,21167.64,Old Adults,High stage 2,Underweight,Normal
+PT2101,41,Female,26.9,0,Yes,Northeast,116,276,20073.58,Matured Adults,Normal,Overweight,High
+PT2547,61,Female,44.7,5,No,Southwest,178,270,12049.68,Old Adults,High stage 2,Obese,High
+PT2181,0,Male,25.7,3,No,Northeast,144,315,8417.52,No Age,High stage 2,Overweight,High
+PT2081,72,Male,23.4,0,No,Southeast,171,188,7751.97,Old Adults,High stage 2,Healthy Weight,Normal
+PT2048,20,Female,23.1,1,No,Southeast,141,188,6295.80,Young Adults,High stage 2,Healthy Weight,Normal
+PT2563,37,Male,15.9,0,Yes,Northwest,0,191,20646.62,Matured Adults,Not given,Underweight,Normal
+PT2263,25,Female,44.4,0,No,Northwest,161,272,9419.85,Young Adults,High stage 2,Obese,High
+PT2207,18,Female,15.3,0,No,Southeast,122,305,3622.54,Teenagers,Elevated,Underweight,High
+PT2214,41,Female,34.4,0,Yes,Northeast,177,234,20539.80,Matured Adults,High stage 2,Obese,Elevated
+PT2580,25,Female,42.3,1,Yes,Southwest,0,207,18533.84,Young Adults,Not given,Obese,Elevated
+PT2113,66,Male,42.5,5,Yes,Northeast,119,177,21275.57,Old Adults,Normal,Obese,Normal
+PT2555,57,Male,28.7,5,Yes,Northwest,93,197,21060.99,Old Adults,Normal,Overweight,Normal
+PT2469,36,Female,25.4,3,Yes,Northwest,152,221,20815.98,Matured Adults,High stage 2,Overweight,Elevated
+PT2421,64,Male,16.4,2,Yes,Northeast,0,274,0.00,Old Adults,Not given,Underweight,High
+PT2485,18,Male,43.2,3,Null,Northeast,101,212,5336.19,Teenagers,Normal,Obese,Elevated
+PT2067,58,Male,43.8,3,No,Northeast,170,154,10306.68,Old Adults,High stage 2,Obese,Normal
+PT2564,59,Female,43.0,0,Yes,Southeast,0,153,20467.25,Old Adults,Not given,Obese,Normal
+PT2460,45,Female,18.7,1,Yes,Southwest,113,153,18939.20,Matured Adults,Normal,Healthy Weight,Normal
+PT2582,60,Female,40.1,1,Yes,Northeast,150,262,22168.28,Old Adults,High stage 2,Obese,High
+PT2262,36,Male,39.1,2,No,Northeast,130,266,8955.50,Matured Adults,High stage 1,Obese,High
+PT2424,35,Female,20.3,2,Yes,Northeast,95,200,17594.25,Adults,Normal,Healthy Weight,Normal
+PT2273,72,Male,25.7,3,Yes,Null,105,241,21685.77,Old Adults,Normal,Overweight,High
+PT2338,18,Male,40.0,5,Yes,Northeast,164,305,21888.01,Teenagers,High stage 2,Obese,High
+PT2040,22,Female,24.8,4,Yes,Northwest,178,220,0.00,Young Adults,High stage 2,Healthy Weight,Elevated
+PT2228,59,Female,21.4,1,No,Northeast,144,151,6561.98,Old Adults,High stage 2,Healthy Weight,Normal
+PT2056,49,Male,40.0,3,Yes,Southeast,178,205,22697.32,Old Adults,High stage 2,Obese,Elevated
+PT2305,56,Null,25.5,0,No,Northeast,0,208,6626.90,Old Adults,Not given,Overweight,Elevated
+PT2238,55,Female,44.3,1,No,Southwest,177,246,10513.35,Old Adults,High stage 2,Obese,High
+PT2510,30,Male,39.2,0,No,Southeast,156,193,7896.22,Adults,High stage 2,Obese,Normal
+PT2125,67,Null,43.4,0,No,Southeast,117,159,7560.13,Old Adults,Normal,Obese,Normal
+PT2517,56,Male,23.0,1,Yes,Northeast,167,255,21983.20,Old Adults,High stage 2,Healthy Weight,High
+PT2130,54,Male,27.4,0,Yes,Northwest,140,253,18455.00,Old Adults,High stage 2,Overweight,High
+PT2206,37,Female,16.7,4,Yes,Northwest,157,238,19951.49,Matured Adults,High stage 2,Underweight,Elevated
+PT2219,63,Male,18.8,5,Yes,Northeast,141,291,23434.80,Old Adults,High stage 2,Healthy Weight,High
+PT2032,28,Female,15.8,4,No,Northwest,168,302,9488.92,Adults,High stage 2,Underweight,High
+PT2476,41,Female,34.9,0,Null,Northeast,172,272,20054.15,Matured Adults,High stage 2,Obese,High
+PT2467,32,Female,31.4,0,No,Null,109,197,5273.58,Adults,Normal,Obese,Normal
+PT2581,0,Female,0.0,2,No,Southwest,123,151,7225.71,No Age,Elevated,Not Given,Normal
+PT2319,0,Male,0.0,3,Yes,Northwest,176,249,23352.73,No Age,High stage 2,Not Given,High
+PT2267,45,Male,42.4,1,Yes,Northwest,107,196,19158.96,Matured Adults,Normal,Obese,Normal
+PT2558,72,Male,17.7,2,Yes,Southeast,127,187,19244.41,Old Adults,Elevated,Underweight,Normal
+PT2239,75,Female,39.2,2,No,Northeast,131,217,0.00,Old Adults,High stage 1,Obese,Elevated
+PT2438,43,Male,44.9,5,Yes,Southwest,171,272,23536.04,Matured Adults,High stage 2,Obese,High
+PT2470,56,Male,31.2,0,No,Northwest,150,0,8975.32,Old Adults,High stage 2,Obese,Not Given
+PT2524,74,Female,26.5,2,No,Northeast,167,304,11362.74,Old Adults,High stage 2,Overweight,High
+PT2037,19,Female,38.3,4,Yes,Northwest,112,186,18368.48,Teenagers,Normal,Obese,Normal
+PT2169,22,Male,42.3,1,Yes,Northeast,104,177,18303.91,Young Adults,Normal,Obese,Normal
+PT2168,72,Male,28.1,0,No,Southeast,117,250,10153.87,Old Adults,Normal,Overweight,High
+PT2033,60,Male,19.7,4,No,Northeast,91,316,7190.32,Old Adults,Normal,Healthy Weight,High
+PT2204,0,Female,20.6,0,No,Southeast,135,212,0.00,No Age,High stage 1,Healthy Weight,Elevated
+PT2520,63,Female,31.0,4,No,Southeast,107,204,7726.19,Old Adults,Normal,Obese,Elevated
+PT2560,67,Male,21.4,3,No,Southwest,168,297,10479.73,Old Adults,High stage 2,Healthy Weight,High
+PT2063,55,Male,26.8,2,Yes,Northwest,100,299,21330.91,Old Adults,Normal,Overweight,High
+PT2312,0,Male,20.9,3,Yes,Southeast,172,286,0.00,No Age,High stage 2,Healthy Weight,High
+PT2359,46,Female,44.1,0,Yes,Southwest,151,198,19600.83,Old Adults,High stage 2,Obese,Normal
+PT2600,26,Male,19.1,2,Yes,Northwest,119,258,17048.50,Adults,Normal,Healthy Weight,High
+PT2396,58,Male,22.1,0,No,Northeast,141,264,7827.04,Old Adults,High stage 2,Healthy Weight,High
+PT2190,45,Female,21.7,5,Yes,Southwest,92,186,18323.64,Matured Adults,Normal,Healthy Weight,Normal
+PT2148,29,Female,19.8,2,No,Southeast,138,193,6114.37,Adults,High stage 1,Healthy Weight,Normal
+PT2577,27,Female,17.9,0,Null,Southeast,173,0,6132.85,Adults,High stage 2,Underweight,Not Given
+PT2504,49,Female,25.9,0,Yes,Northeast,161,246,20347.20,Old Adults,High stage 2,Overweight,High
+PT2079,25,Male,15.1,0,No,Northeast,115,153,5960.70,Young Adults,Normal,Underweight,Normal
+PT2473,65,Male,20.4,2,Yes,Southwest,102,291,18912.86,Old Adults,Normal,Healthy Weight,High
+PT2198,47,Female,44.7,1,No,Northeast,168,241,10244.71,Old Adults,High stage 2,Obese,High
+PT2265,36,Female,41.9,0,No,Southeast,108,313,5862.09,Matured Adults,Normal,Obese,High
+PT2225,38,Male,27.9,5,Yes,Northeast,153,295,21640.46,Matured Adults,High stage 2,Overweight,High
+PT2551,58,Male,42.6,2,Yes,Northwest,149,154,21492.54,Old Adults,High stage 2,Obese,Normal
+PT2052,35,Male,18.9,4,No,Northwest,104,191,5369.69,Adults,Normal,Healthy Weight,Normal
+PT2073,35,Female,0.0,1,No,Southwest,127,282,5486.63,Adults,Elevated,Not Given,High
+PT2496,39,Male,21.4,2,No,Southwest,169,158,6710.40,Matured Adults,High stage 2,Healthy Weight,Normal
+PT2271,71,Female,40.9,3,Yes,Northeast,142,272,22303.85,Old Adults,High stage 2,Obese,High
+PT2116,68,Male,17.4,1,Null,Northwest,121,254,6438.20,Old Adults,Elevated,Underweight,High
+PT2578,32,Male,16.9,0,Yes,Northwest,135,0,0.00,Adults,High stage 1,Underweight,Not Given
+PT2573,59,Male,35.6,2,No,Northwest,0,215,7095.49,Old Adults,Not given,Obese,Elevated
+PT2135,56,Female,26.6,0,Yes,Northwest,171,206,0.00,Old Adults,High stage 2,Overweight,Elevated
+PT2532,44,Female,35.0,0,Yes,Southeast,174,214,18514.15,Matured Adults,High stage 2,Obese,Elevated
+PT2397,56,Male,40.9,5,Yes,Northwest,120,164,22143.42,Old Adults,Normal,Obese,Normal
+PT2126,27,Male,21.1,2,Yes,Northwest,91,233,16942.98,Adults,Normal,Healthy Weight,Elevated
+PT2031,58,Male,17.6,5,No,Southwest,141,171,9630.40,Old Adults,High stage 2,Underweight,Normal
+PT2165,61,Female,35.6,4,Null,Southeast,172,205,20642.26,Old Adults,High stage 2,Obese,Elevated
+PT2076,23,Female,37.4,2,Yes,Northwest,167,311,20520.23,Young Adults,High stage 2,Obese,High
+PT2008,49,Null,36.9,2,Yes,Northeast,0,281,20018.37,Old Adults,Not given,Obese,High
+PT2457,69,Male,21.0,5,Yes,Northeast,130,0,20309.24,Old Adults,High stage 1,Healthy Weight,Not Given
+PT2327,46,Female,18.9,5,Yes,Southwest,165,244,21537.98,Old Adults,High stage 2,Healthy Weight,High
+PT2531,58,Male,36.7,4,Yes,Southwest,139,281,22665.58,Old Adults,High stage 1,Obese,High
+PT2328,43,Male,30.3,1,Yes,Northeast,159,219,20475.81,Matured Adults,High stage 2,Obese,Elevated
+PT2245,55,Female,20.7,1,Yes,Northwest,179,224,19380.48,Old Adults,High stage 2,Healthy Weight,Elevated
+PT2481,28,Female,40.2,0,No,Southwest,169,282,7140.84,Adults,High stage 2,Obese,High
+PT2354,65,Male,15.8,3,No,Southeast,137,197,8484.07,Old Adults,High stage 1,Underweight,Normal
+PT2283,72,Male,16.6,4,No,Southeast,121,0,9285.36,Old Adults,Elevated,Underweight,Not Given
+PT2236,46,Male,38.5,4,Yes,Southeast,125,165,20175.54,Old Adults,Elevated,Obese,Normal
+PT2592,38,Female,16.3,2,No,Northwest,179,208,5524.96,Matured Adults,High stage 2,Underweight,Elevated
+PT2015,35,Female,27.5,2,No,Southwest,119,188,4748.95,Adults,Normal,Overweight,Normal
+PT2290,65,Male,37.2,2,No,Northwest,173,248,9685.58,Old Adults,High stage 2,Obese,High
+PT2472,27,Female,24.0,1,Yes,Southeast,147,273,18832.19,Adults,High stage 2,Healthy Weight,High
+PT2431,50,Male,32.8,3,No,Southwest,135,166,7048.57,Old Adults,High stage 1,Obese,Normal
+PT2121,27,Male,41.5,4,No,Southeast,98,251,7294.96,Adults,Normal,Obese,High
+PT2279,55,Null,37.8,0,Yes,Northeast,141,0,20642.79,Old Adults,High stage 2,Obese,Not Given
+PT2158,75,Male,32.8,4,No,Southwest,0,192,10128.51,Old Adults,Not given,Obese,Normal
+PT2170,28,Male,44.3,5,Yes,Northeast,95,185,20135.88,Adults,Normal,Obese,Normal
+PT2027,40,Female,15.9,0,Yes,Southwest,123,199,17531.57,Matured Adults,Elevated,Underweight,Normal
+PT2309,50,Female,33.9,4,Yes,Northwest,154,198,20970.78,Old Adults,High stage 2,Obese,Normal
+PT2152,21,Null,39.6,2,Yes,Southeast,90,158,17190.91,Young Adults,Normal,Obese,Normal
+PT2535,65,Female,38.2,1,Yes,Southeast,92,306,21500.54,Old Adults,Normal,Obese,High
+PT2355,51,Female,20.1,5,Null,Southeast,138,197,19697.92,Old Adults,High stage 1,Healthy Weight,Normal
+PT2433,0,Male,22.9,3,No,Southeast,156,0,9553.85,No Age,High stage 2,Healthy Weight,Not Given
+PT2534,25,Female,20.0,0,Yes,Northeast,146,200,19120.71,Young Adults,High stage 2,Healthy Weight,Normal
+PT2593,47,Female,17.5,1,Null,Southeast,146,185,20217.80,Old Adults,High stage 2,Underweight,Normal
+PT2505,66,Male,0.0,0,Yes,Southwest,94,233,21249.41,Old Adults,Normal,Not Given,Elevated
+PT2243,47,Female,21.2,2,Yes,Northeast,139,267,19343.69,Old Adults,High stage 1,Healthy Weight,High
+PT2002,50,Female,16.1,3,No,Northeast,120,173,6519.14,Old Adults,Normal,Underweight,Normal
+PT2142,41,Male,39.1,4,Yes,Northeast,95,312,19486.81,Matured Adults,Normal,Obese,High
+PT2306,41,Male,27.0,4,Yes,Northwest,114,257,19830.14,Matured Adults,Normal,Overweight,High
+PT2216,24,Female,26.0,3,Yes,Northwest,126,261,18185.87,Young Adults,Elevated,Overweight,High
+PT2371,26,Male,31.5,5,Yes,Northeast,148,250,21322.90,Adults,High stage 2,Obese,High
+PT2568,58,Male,34.4,1,Yes,Northeast,123,260,20911.42,Old Adults,Elevated,Obese,High
+PT2156,48,Female,19.0,1,No,Northwest,147,174,6031.01,Old Adults,High stage 2,Healthy Weight,Normal
+PT2241,72,Male,35.5,3,Yes,Northeast,159,291,23084.29,Old Adults,High stage 2,Obese,High
+PT2333,26,Null,20.3,2,No,Southeast,142,156,7095.19,Adults,High stage 2,Healthy Weight,Normal
+PT2060,29,Female,23.1,0,Yes,Southeast,132,290,17306.60,Adults,High stage 1,Healthy Weight,High
+PT2523,75,Male,42.0,5,No,Southwest,126,183,10212.36,Old Adults,Elevated,Obese,Normal
+PT2461,53,Null,39.0,3,No,Null,117,286,9904.91,Old Adults,Normal,Obese,High
+PT2375,73,Male,20.0,5,Yes,Northeast,122,181,19567.90,Old Adults,Elevated,Healthy Weight,Normal
+PT2222,62,Female,32.9,5,Yes,Northwest,0,320,21974.77,Old Adults,Not given,Obese,High
+PT2255,66,Male,43.2,5,No,Southeast,165,301,11715.84,Old Adults,High stage 2,Obese,High
+PT2449,18,Null,22.0,1,Null,Northeast,177,225,6181.55,Teenagers,High stage 2,Healthy Weight,Elevated
+PT2208,27,Female,20.6,3,Yes,Northwest,116,253,19361.02,Adults,Normal,Healthy Weight,High
+PT2484,67,Female,0.0,2,Yes,Null,149,301,22924.54,Old Adults,High stage 2,Not Given,High
+PT2380,0,Female,37.8,2,No,Northeast,93,237,8951.45,No Age,Normal,Obese,Elevated
+PT2054,29,Male,25.4,0,Yes,Null,91,154,0.00,Adults,Normal,Overweight,Normal
+PT2567,47,Female,21.3,0,No,Northwest,142,282,8697.39,Old Adults,High stage 2,Healthy Weight,High
+PT2270,22,Female,37.0,3,No,Northeast,156,238,7225.66,Young Adults,High stage 2,Obese,Elevated
+PT2278,24,Male,41.1,5,No,Northeast,124,181,7060.54,Young Adults,Elevated,Obese,Normal
+PT2256,59,Null,29.1,2,Yes,Southwest,105,245,0.00,Old Adults,Normal,Overweight,High
+PT2034,65,Female,28.0,1,No,Null,122,204,6608.90,Old Adults,Elevated,Overweight,Elevated
+PT2427,44,Female,44.2,3,No,Southwest,108,312,7267.75,Matured Adults,Normal,Obese,High
+PT2210,51,Male,37.3,3,No,Northeast,161,180,8481.48,Old Adults,High stage 2,Obese,Normal
+PT2442,71,Female,17.7,5,No,Northeast,115,182,7881.44,Old Adults,Normal,Underweight,Normal
+PT2463,44,Female,34.8,2,No,Southwest,177,0,8352.51,Matured Adults,High stage 2,Obese,Not Given
+PT2197,31,Female,29.3,0,No,Null,0,237,6539.05,Adults,Not given,Overweight,Elevated
+PT2366,58,Male,40.4,1,No,Southwest,178,0,8064.75,Old Adults,High stage 2,Obese,Not Given
+PT2162,58,Male,44.8,5,No,Northeast,138,261,10823.56,Old Adults,High stage 1,Obese,High
+PT2509,35,Male,19.9,4,No,Northeast,158,238,8825.17,Adults,High stage 2,Healthy Weight,Elevated
+PT2194,0,Female,0.0,0,Yes,Southwest,156,319,23160.59,No Age,High stage 2,Not Given,High
+PT2300,43,Male,31.7,3,No,Southeast,90,277,7594.02,Matured Adults,Normal,Obese,High
+PT2051,22,Male,40.9,3,Yes,Southeast,160,256,22234.01,Young Adults,High stage 2,Obese,High
+PT2192,74,Female,36.0,1,No,Northwest,172,181,9521.71,Old Adults,High stage 2,Obese,Normal
+PT2414,74,Female,21.5,4,No,Southwest,124,184,9158.49,Old Adults,Elevated,Healthy Weight,Normal
+PT2358,64,Female,44.9,4,Yes,Northeast,108,208,20084.91,Old Adults,Normal,Obese,Elevated
+PT2251,72,Male,40.9,5,No,Northeast,180,173,10325.58,Old Adults,High stage 2,Obese,Normal
+PT2217,34,Male,16.6,2,Yes,Southeast,153,253,19297.17,Adults,High stage 2,Underweight,High
+PT2029,0,Female,25.1,3,Yes,Northeast,151,317,20838.02,No Age,High stage 2,Overweight,High
+PT2049,50,Male,0.0,2,Yes,Southeast,0,196,18663.95,Old Adults,Not given,Not Given,Normal
+PT2014,73,Female,17.4,3,No,Southeast,107,260,9685.95,Old Adults,Normal,Underweight,High
+PT2007,47,Male,24.0,1,No,Northwest,100,297,6490.75,Old Adults,Normal,Healthy Weight,High
+PT2412,54,Female,27.3,3,No,Northwest,93,214,5800.30,Old Adults,Normal,Overweight,Elevated
+PT2114,47,Female,38.7,0,No,Northwest,153,0,7598.12,Old Adults,High stage 2,Obese,Not Given
+PT2104,56,Female,27.5,5,Yes,Northwest,140,265,22144.50,Old Adults,High stage 2,Overweight,High
+PT2439,29,Male,19.5,5,No,Southeast,152,283,9100.79,Adults,High stage 2,Healthy Weight,High
+PT2311,18,Male,36.3,4,Yes,Southeast,140,175,18536.60,Teenagers,High stage 2,Obese,Normal
+PT2448,48,Female,41.7,0,No,Southwest,107,281,9560.40,Old Adults,Normal,Obese,High
+PT2166,50,Male,20.1,1,No,Northwest,110,233,5081.81,Old Adults,Normal,Healthy Weight,Elevated
+PT2005,37,Male,39.5,1,Yes,Northwest,137,174,18663.23,Matured Adults,High stage 1,Obese,Normal
+PT2493,61,Female,16.5,5,No,Southeast,138,253,9884.35,Old Adults,High stage 1,Underweight,High
+PT2443,68,Male,33.5,2,Yes,Southwest,138,243,19635.26,Old Adults,High stage 1,Obese,High
+PT2466,69,Female,44.4,3,Yes,Southeast,138,189,21436.35,Old Adults,High stage 1,Obese,Normal
+PT2203,59,Female,38.4,3,Yes,Northwest,124,246,21716.35,Old Adults,Elevated,Obese,High
+PT2213,54,Female,35.0,3,Yes,Southwest,143,169,20241.56,Old Adults,High stage 2,Obese,Normal
+PT2252,54,Female,34.2,5,Yes,Southwest,0,264,22301.08,Old Adults,Not given,Obese,High
+PT2323,42,Female,29.0,0,No,Null,94,221,6932.82,Matured Adults,Normal,Overweight,Elevated
+PT2157,27,Female,0.0,3,Yes,Northeast,0,315,20522.64,Adults,Not given,Not Given,High
+PT2174,68,Female,0.0,2,Yes,Southwest,123,0,18818.70,Old Adults,Elevated,Not Given,Not Given
+PT2122,0,Male,30.8,5,Yes,Southwest,94,176,17511.48,No Age,Normal,Obese,Normal
+PT2393,37,Female,0.0,5,Yes,Southeast,99,198,19058.03,Matured Adults,Normal,Not Given,Normal
+PT2553,50,Female,42.5,0,Yes,Northeast,161,315,22514.06,Old Adults,High stage 2,Obese,High
+PT2026,39,Female,21.7,0,Null,Southwest,119,201,5604.92,Matured Adults,Normal,Healthy Weight,Elevated
+PT2071,36,Male,33.5,5,No,Northeast,166,187,8305.32,Matured Adults,High stage 2,Obese,Normal
+PT2119,47,Male,41.7,1,Null,Northeast,0,225,6490.19,Old Adults,Not given,Obese,Elevated
+PT2212,33,Female,19.9,4,No,Northeast,110,232,5947.88,Adults,Normal,Healthy Weight,Elevated
+PT2579,29,Female,0.0,5,Yes,Southeast,136,0,18585.15,Adults,High stage 1,Not Given,Not Given
+PT2507,59,Null,33.8,1,Yes,Northeast,143,290,23212.45,Old Adults,High stage 2,Obese,High
+PT2530,19,Female,38.3,0,Yes,Southeast,144,245,18437.17,Teenagers,High stage 2,Obese,High
+PT2422,51,Female,15.1,1,No,Northwest,171,289,8258.19,Old Adults,High stage 2,Underweight,High
+PT2407,41,Female,44.7,1,No,Northeast,93,309,6934.43,Matured Adults,Normal,Obese,High
+PT2010,54,Male,25.2,2,Yes,Southwest,164,266,20018.29,Old Adults,High stage 2,Overweight,High
+PT2596,31,Female,40.0,1,Yes,Southwest,124,207,19674.81,Adults,Elevated,Obese,Elevated
+PT2232,47,Null,43.0,2,Yes,Null,91,165,18074.19,Old Adults,Normal,Obese,Normal
+PT2035,33,Male,24.8,4,No,Northwest,97,240,7531.11,Adults,Normal,Healthy Weight,High
+PT2039,30,Male,16.3,0,Yes,Southwest,161,157,18757.98,Adults,High stage 2,Underweight,Normal
+PT2408,21,Male,30.1,4,No,Southeast,167,243,9268.79,Young Adults,High stage 2,Obese,High
+PT2426,52,Male,31.5,5,No,Southeast,141,258,9944.80,Old Adults,High stage 2,Obese,High
+PT2500,50,Male,20.7,1,No,Northeast,90,194,4853.22,Old Adults,Normal,Healthy Weight,Normal
+PT2089,54,Female,41.6,5,No,Southwest,142,284,10326.01,Old Adults,High stage 2,Obese,High
+PT2324,39,Female,22.3,1,Yes,Northwest,124,289,19593.02,Matured Adults,Elevated,Healthy Weight,High
+PT2024,51,Male,19.4,4,Null,Southeast,172,173,21002.59,Old Adults,High stage 2,Healthy Weight,Normal
+PT2515,53,Female,27.4,0,Yes,Southwest,136,251,19382.03,Old Adults,High stage 1,Overweight,High
+PT2575,31,Male,26.6,1,Null,Northwest,134,235,16778.95,Adults,High stage 1,Overweight,Elevated
+PT2373,21,Male,16.3,5,Yes,Northwest,148,226,17889.61,Young Adults,High stage 2,Underweight,Elevated
+PT2447,75,Female,37.7,0,Null,Southwest,149,261,22256.68,Old Adults,High stage 2,Obese,High
+PT2519,43,Female,40.2,3,No,Southwest,133,239,8557.05,Matured Adults,High stage 1,Obese,Elevated
+PT2462,27,Female,21.2,0,No,Northeast,115,173,5974.61,Adults,Normal,Healthy Weight,Normal
+PT2253,41,Female,44.8,1,No,Northeast,122,240,5715.83,Matured Adults,Elevated,Obese,High
+PT2480,24,Male,18.2,0,No,Northwest,178,208,4553.12,Young Adults,High stage 2,Underweight,Elevated
+PT2070,31,Female,37.2,3,No,Southwest,99,272,0.00,Adults,Normal,Obese,High
+PT2108,31,Female,25.7,2,No,Northeast,96,271,5779.15,Adults,Normal,Overweight,High
+PT2066,51,Male,32.1,0,No,Northwest,100,0,5101.59,Old Adults,Normal,Obese,Not Given
+PT2347,53,Female,37.8,1,No,Northwest,166,268,10736.46,Old Adults,High stage 2,Obese,High
+PT2351,66,Female,17.5,5,Yes,Southeast,0,315,20816.63,Old Adults,Not given,Underweight,High
+PT2444,66,Male,44.1,3,No,Southeast,135,211,8502.07,Old Adults,High stage 1,Obese,Elevated
+PT2128,44,Male,38.9,5,Yes,Northwest,171,286,21307.46,Matured Adults,High stage 2,Obese,High
+PT2059,60,Female,41.1,5,Yes,Northwest,178,225,21101.71,Old Adults,High stage 2,Obese,Elevated
+PT2486,50,Null,20.0,0,No,Northwest,115,206,6858.11,Old Adults,Normal,Healthy Weight,Elevated
+PT2090,0,Male,37.6,3,Yes,Southeast,106,278,0.00,No Age,Normal,Obese,High
+PT2318,33,Female,16.3,4,No,Southeast,90,266,6239.03,Adults,Normal,Underweight,High
+PT2353,58,Male,43.1,5,No,Southeast,173,212,9220.43,Old Adults,High stage 2,Obese,Elevated
+PT2057,0,Female,40.0,5,No,Northwest,141,238,10795.65,No Age,High stage 2,Obese,Elevated
+PT2163,47,Male,37.3,3,No,Northwest,103,216,6684.89,Old Adults,Normal,Obese,Elevated
+PT2456,31,Male,34.6,3,No,Southwest,180,299,7949.85,Adults,High stage 2,Obese,High
+PT2389,33,Female,35.4,2,Yes,Southeast,155,312,20109.61,Adults,High stage 2,Obese,High
+PT2240,28,Male,42.6,0,Yes,Northwest,163,187,18777.55,Adults,High stage 2,Obese,Normal
+PT2475,59,Female,19.0,4,Yes,Null,137,319,20992.72,Old Adults,High stage 1,Healthy Weight,High
+PT2231,63,Female,40.7,0,Yes,Southeast,170,292,0.00,Old Adults,High stage 2,Obese,High
+PT2229,60,Male,44.6,0,No,Northeast,106,270,7229.33,Old Adults,Normal,Obese,High
+PT2269,29,Female,19.1,0,No,Northwest,164,228,6702.87,Adults,High stage 2,Healthy Weight,Elevated
+PT2465,63,Male,36.6,2,Yes,Southeast,160,204,20401.69,Old Adults,High stage 2,Obese,Elevated
+PT2221,48,Male,38.0,0,Yes,Southwest,0,187,20560.44,Old Adults,Not given,Obese,Normal
+PT2141,57,Female,40.1,3,No,Northeast,98,182,7731.73,Old Adults,Normal,Obese,Normal
+PT2464,21,Female,19.0,1,No,Southeast,119,299,6381.62,Young Adults,Normal,Healthy Weight,High
+PT2134,22,Male,26.5,1,Yes,Northwest,95,273,17433.58,Young Adults,Normal,Overweight,High
+PT2331,41,Male,37.8,1,Yes,Southeast,101,207,17983.70,Matured Adults,Normal,Obese,Elevated
+PT2381,49,Male,29.5,0,Yes,Northeast,113,308,20174.89,Old Adults,Normal,Overweight,High
+PT2362,29,Female,19.9,2,Yes,Southwest,162,239,18946.55,Adults,High stage 2,Healthy Weight,Elevated
+PT2131,18,Null,42.0,3,Yes,Northeast,141,297,21968.51,Teenagers,High stage 2,Obese,High
+PT2171,58,Male,35.9,5,Yes,Northeast,165,243,22151.94,Old Adults,High stage 2,Obese,High
+PT2020,56,Male,18.1,4,No,Northeast,136,307,6662.50,Old Adults,High stage 1,Underweight,High
+PT2053,29,Female,43.0,5,Yes,Northwest,127,264,20530.27,Adults,Elevated,Obese,High
+PT2516,36,Female,18.6,3,Yes,Northeast,158,295,19732.76,Matured Adults,High stage 2,Healthy Weight,High
+PT2499,32,Male,41.7,4,No,Southeast,153,231,10169.35,Adults,High stage 2,Obese,Elevated
+PT2257,28,Female,22.2,1,No,Northeast,149,199,7428.55,Adults,High stage 2,Healthy Weight,Normal
+PT2514,71,Female,34.1,2,Yes,Northwest,125,287,21106.66,Old Adults,Elevated,Obese,High
+PT2167,42,Male,33.0,3,No,Southwest,150,285,10072.85,Matured Adults,High stage 2,Obese,High
+PT2350,46,Female,32.1,2,No,Northeast,95,152,6731.53,Old Adults,Normal,Obese,Normal
+PT2291,63,Male,28.8,0,Yes,Southwest,150,229,0.00,Old Adults,High stage 2,Overweight,Elevated
+PT2149,34,Male,38.0,0,No,Southeast,147,292,8544.36,Adults,High stage 2,Obese,High
+PT2416,46,Female,32.4,1,No,Southeast,95,262,6590.89,Old Adults,Normal,Obese,High
+PT2100,34,Female,35.0,2,No,Southwest,94,236,7055.00,Adults,Normal,Obese,Elevated
+PT2223,58,Female,18.0,1,Yes,Null,102,0,17820.28,Old Adults,Normal,Underweight,Not Given
+PT2307,46,Male,42.0,4,Yes,Northeast,111,242,20474.23,Old Adults,Normal,Obese,High
+PT2172,70,Male,41.7,0,No,Southwest,103,213,7119.17,Old Adults,Normal,Obese,Elevated
+PT2489,63,Male,32.5,3,No,Southwest,107,216,8985.29,Old Adults,Normal,Obese,Elevated
+PT2340,43,Female,33.5,1,Yes,Northeast,134,258,19287.67,Matured Adults,High stage 1,Obese,High
+PT2399,59,Male,34.2,0,Null,Southeast,131,0,7448.80,Old Adults,High stage 1,Obese,Not Given
+PT2403,19,Female,21.3,4,Yes,Southeast,136,258,17960.32,Teenagers,High stage 1,Healthy Weight,High
+PT2498,20,Female,39.7,1,No,Null,132,188,5269.12,Young Adults,High stage 1,Obese,Normal
+PT2363,48,Male,31.3,4,No,Southwest,158,310,11074.26,Old Adults,High stage 2,Obese,High
+PT2506,18,Male,19.3,4,Yes,Northeast,140,194,18000.12,Teenagers,High stage 2,Healthy Weight,Normal
+PT2098,35,Male,34.3,1,No,Northwest,160,213,6195.84,Adults,High stage 2,Obese,Elevated
+PT2083,74,Male,31.5,5,Yes,Northeast,142,265,23934.74,Old Adults,High stage 2,Obese,High
+PT2479,30,Male,27.1,1,No,Northwest,158,278,7144.94,Adults,High stage 2,Overweight,High
+PT2178,30,Male,37.9,0,Yes,Southeast,152,174,19248.45,Adults,High stage 2,Obese,Normal
+PT2137,28,Female,25.8,1,No,Northwest,95,293,7275.45,Adults,Normal,Overweight,High
+PT2237,59,Female,39.1,4,Yes,Northeast,0,303,22493.87,Old Adults,Not given,Obese,High
+PT2277,62,Female,20.9,0,Yes,Southwest,156,211,20461.94,Old Adults,High stage 2,Healthy Weight,Elevated
+PT2459,31,Male,33.3,3,No,Southwest,116,202,5121.15,Adults,Normal,Obese,Elevated
+PT2080,36,Null,26.2,3,No,Northeast,136,259,8038.97,Matured Adults,High stage 1,Overweight,High
+PT2205,38,Female,29.5,4,No,Northeast,174,242,8328.26,Matured Adults,High stage 2,Overweight,High
+PT2417,73,Female,44.8,2,No,Null,104,188,10361.01,Old Adults,Normal,Obese,Normal
+PT2075,47,Male,39.6,3,Null,Southwest,116,203,18349.84,Old Adults,Normal,Obese,Elevated
+PT2282,39,Female,22.2,2,No,Southwest,162,232,0.00,Matured Adults,High stage 2,Healthy Weight,Elevated
+PT2249,67,Male,27.8,3,Yes,Northwest,122,159,19434.53,Old Adults,Elevated,Overweight,Normal
+PT2357,24,Male,39.1,5,No,Null,117,276,7814.94,Young Adults,Normal,Obese,High
+PT2453,27,Male,25.0,4,Yes,Northwest,158,220,19610.03,Adults,High stage 2,Overweight,Elevated
+PT2415,36,Male,24.9,3,No,Northwest,130,306,7486.78,Matured Adults,High stage 1,Healthy Weight,High
+PT2301,37,Female,31.1,1,No,Southwest,164,209,6279.79,Matured Adults,High stage 2,Obese,Elevated
+PT2365,54,Female,43.6,3,No,Northwest,128,237,8307.21,Old Adults,Elevated,Obese,Elevated
+PT2322,52,Female,25.1,5,Yes,Northeast,144,239,21267.52,Old Adults,High stage 2,Overweight,Elevated
+PT2011,23,Male,0.0,5,Yes,Northeast,179,229,20343.39,Young Adults,High stage 2,Not Given,Elevated
+PT2303,18,Male,16.4,4,No,Southeast,158,229,6699.50,Teenagers,High stage 2,Underweight,Elevated
+PT2435,33,Female,20.2,0,No,Northwest,171,316,9965.34,Adults,High stage 2,Healthy Weight,High
+PT2392,74,Female,28.6,3,No,Southeast,0,300,8014.98,Old Adults,Not given,Overweight,High
+PT2064,72,Female,34.7,5,Yes,Southwest,131,276,21130.39,Old Adults,High stage 1,Obese,High
+PT2432,51,Male,33.4,5,Yes,Northeast,170,289,23046.73,Old Adults,High stage 2,Obese,High
+PT2454,23,Male,26.5,5,Yes,Null,155,257,21283.19,Young Adults,High stage 2,Overweight,High
+PT2017,44,Male,26.1,4,Yes,Northwest,178,281,22816.67,Matured Adults,High stage 2,Overweight,High
+PT2294,19,Female,31.5,0,Yes,Southwest,174,165,19590.99,Teenagers,High stage 2,Obese,Normal
+PT2191,65,Female,15.2,1,No,Southwest,119,320,8128.66,Old Adults,Normal,Underweight,High
+PT2030,59,Male,40.0,0,No,Northwest,151,195,8651.78,Old Adults,High stage 2,Obese,Normal
+PT2497,23,Male,20.6,3,No,Northwest,0,205,5834.85,Young Adults,Not given,Healthy Weight,Elevated
+PT2110,69,Female,38.0,0,No,Northeast,149,166,10140.01,Old Adults,High stage 2,Obese,Normal
+PT2537,54,Female,24.5,2,Yes,Northeast,95,194,19343.96,Old Adults,Normal,Healthy Weight,Normal
+PT2536,22,Male,21.2,0,No,Southeast,161,240,6254.73,Young Adults,High stage 2,Healthy Weight,High
+PT2127,41,Female,33.6,0,No,Northeast,153,290,8516.52,Matured Adults,High stage 2,Obese,High
+PT2047,51,Male,23.9,0,Yes,Northwest,103,171,17280.69,Old Adults,Normal,Healthy Weight,Normal
+PT2259,42,Male,33.9,3,Yes,Southeast,119,272,18880.83,Matured Adults,Normal,Obese,High
+PT2342,0,Female,35.2,1,No,Northwest,95,293,6245.59,No Age,Normal,Obese,High
+PT2298,67,Male,32.6,3,No,Northwest,143,0,10824.28,Old Adults,High stage 2,Obese,Not Given
+PT2215,24,Male,29.5,1,Yes,Null,143,310,18650.70,Young Adults,High stage 2,Overweight,High
+PT2364,43,Male,33.6,0,No,Southeast,167,318,8057.12,Matured Adults,High stage 2,Obese,High
+PT2588,47,Female,19.0,3,No,Southeast,102,202,5731.89,Old Adults,Normal,Healthy Weight,Elevated
+PT2102,37,Female,21.9,1,Yes,Southeast,103,309,18451.29,Matured Adults,Normal,Healthy Weight,High
+PT2025,34,Male,26.0,1,Yes,Northwest,158,288,20897.16,Adults,High stage 2,Overweight,High
+PT2559,54,Male,38.1,0,Yes,Northeast,95,179,19534.63,Old Adults,Normal,Obese,Normal
+PT2260,41,Female,25.0,5,Yes,Northwest,147,291,0.00,Matured Adults,High stage 2,Overweight,High
+PT2571,55,Female,34.7,4,Yes,Null,128,169,18723.82,Old Adults,Elevated,Obese,Normal
+PT2234,73,Female,33.3,2,Yes,Southwest,150,192,20682.72,Old Adults,High stage 2,Obese,Normal
+PT2001,38,Female,26.8,0,Yes,Northeast,136,299,17182.00,Matured Adults,High stage 1,Overweight,High
+PT2385,40,Male,15.2,4,No,Southeast,119,155,5358.22,Matured Adults,Normal,Underweight,Normal
+PT2452,48,Male,31.5,5,No,Northwest,142,162,10405.80,Old Adults,High stage 2,Obese,Normal
+PT2569,29,Null,28.1,5,No,Southeast,140,213,6161.21,Adults,High stage 2,Overweight,Elevated
+PT2478,25,Male,29.0,1,Yes,Northeast,154,215,18390.70,Young Adults,High stage 2,Overweight,Elevated
+PT2390,73,Male,36.5,2,Yes,Southeast,175,232,23090.99,Old Adults,High stage 2,Obese,Elevated
+PT2226,70,Null,38.2,3,Yes,Southwest,147,167,20734.39,Old Adults,High stage 2,Obese,Normal
+PT2446,73,Male,17.4,3,No,Southwest,157,256,10083.80,Old Adults,High stage 2,Underweight,High
+PT2013,57,Male,29.8,1,Yes,Northwest,121,251,19610.85,Old Adults,Elevated,Overweight,High
+PT2405,63,Female,37.9,5,Yes,Southwest,161,221,22008.06,Old Adults,High stage 2,Obese,Elevated
+PT2211,32,Female,29.2,4,Yes,Southwest,149,186,20653.26,Adults,High stage 2,Overweight,Normal
+PT2274,70,Male,38.4,3,Yes,Northeast,127,177,22066.16,Old Adults,Elevated,Obese,Normal
+PT2085,36,Null,22.7,5,No,Southeast,141,317,8378.00,Matured Adults,High stage 2,Healthy Weight,High
+PT2310,21,Female,31.9,0,Yes,Northeast,178,255,17996.20,Young Adults,High stage 2,Obese,High
+PT2296,60,Null,19.2,1,Yes,Null,156,174,20668.30,Old Adults,High stage 2,Healthy Weight,Normal
+PT2337,54,Female,32.1,5,Yes,Southeast,145,297,22173.12,Old Adults,High stage 2,Obese,High
+PT2230,64,Male,22.3,5,No,Northwest,0,243,9860.07,Old Adults,Not given,Healthy Weight,High
+PT2147,48,Null,0.0,4,Yes,Northwest,130,245,19178.50,Old Adults,High stage 1,Not Given,High
+PT2159,20,Male,30.9,3,No,Northwest,110,164,6989.23,Young Adults,Normal,Obese,Normal
+PT2538,44,Male,39.1,3,Yes,Southeast,103,189,19037.63,Matured Adults,Normal,Obese,Normal
+PT2105,74,Null,37.0,0,No,Southeast,114,197,8377.40,Old Adults,Normal,Obese,Normal
+PT2345,33,Female,22.3,4,Null,Southwest,107,314,6742.38,Adults,Normal,Healthy Weight,High
+PT2490,37,Male,37.3,5,Yes,Northwest,145,248,23063.52,Matured Adults,High stage 2,Obese,High
+PT2218,35,Null,25.3,1,No,Southwest,105,234,4644.93,Adults,Normal,Overweight,Elevated
+PT2543,68,Male,28.9,0,No,Northeast,131,236,7507.74,Old Adults,High stage 1,Overweight,Elevated
+PT2160,24,Male,33.4,5,No,Northwest,142,201,8258.77,Young Adults,High stage 2,Obese,Elevated
+PT2091,68,Female,17.8,1,No,Southwest,172,264,9063.51,Old Adults,High stage 2,Underweight,High
+PT2175,36,Male,36.5,2,Yes,Southwest,126,308,20326.96,Matured Adults,Elevated,Obese,High
+PT2182,31,Male,22.9,4,Yes,Northwest,138,311,18324.73,Adults,High stage 1,Healthy Weight,High
+PT2583,25,Female,31.7,3,Yes,Southwest,105,274,18990.56,Young Adults,Normal,Obese,High
+PT2320,55,Female,27.4,3,No,Southwest,92,212,6056.40,Old Adults,Normal,Overweight,Elevated
+PT2341,0,Female,30.1,5,No,Southwest,0,163,9285.76,No Age,Not given,Obese,Normal
+PT2487,63,Male,44.9,3,Yes,Southwest,157,234,23468.29,Old Adults,High stage 2,Obese,Elevated
+PT2471,66,Female,32.4,2,Yes,Northeast,90,238,18927.12,Old Adults,Normal,Obese,Elevated
+PT2275,49,Female,30.4,4,Yes,Northwest,92,212,0.00,Old Adults,Normal,Obese,Elevated
+PT2369,30,Male,35.1,5,No,Northwest,160,267,8785.66,Adults,High stage 2,Obese,High
+PT2177,31,Female,40.9,0,Yes,Null,111,261,17507.90,Adults,Normal,Obese,High
+PT2078,49,Null,28.5,2,No,Northwest,143,238,7888.32,Old Adults,High stage 2,Overweight,Elevated
+PT2084,26,Female,41.1,3,Null,Northwest,111,270,19410.60,Adults,Normal,Obese,High
+PT2038,64,Male,31.7,0,No,Southwest,103,293,7372.47,Old Adults,Normal,Obese,High
+PT2346,37,Null,0.0,1,Yes,Northwest,132,311,20586.18,Matured Adults,High stage 1,Not Given,High
+PT2525,35,Male,0.0,1,Yes,Northeast,136,295,19758.47,Adults,High stage 1,Not Given,High
+PT2145,49,Male,43.7,1,No,Northwest,98,239,7703.33,Old Adults,Normal,Obese,Elevated
+PT2400,43,Male,35.4,2,No,Northeast,143,161,7135.59,Matured Adults,High stage 2,Obese,Normal
+PT2193,38,Male,33.8,0,No,Northwest,141,311,7397.38,Matured Adults,High stage 2,Obese,High
+PT2406,51,Male,19.0,0,Yes,Southwest,102,317,19617.59,Old Adults,Normal,Healthy Weight,High
+PT2528,69,Male,16.2,3,Yes,Southwest,118,225,19710.35,Old Adults,Normal,Underweight,Elevated
+PT2410,73,Null,21.4,2,No,Southwest,117,232,8403.45,Old Adults,Normal,Healthy Weight,Elevated
+PT2413,63,Female,22.3,2,No,Southeast,144,314,8924.05,Old Adults,High stage 2,Healthy Weight,High
+PT2293,33,Male,31.7,3,Yes,Southeast,117,225,17122.72,Adults,Normal,Obese,Elevated
+PT2384,20,Female,20.1,2,No,Southwest,132,297,5711.22,Young Adults,High stage 1,Healthy Weight,High
+PT2201,69,Female,28.9,1,No,Northeast,171,199,8891.48,Old Adults,High stage 2,Overweight,Normal
+PT2436,20,Male,26.4,3,Yes,Southwest,109,214,17109.44,Young Adults,Normal,Overweight,Elevated
+PT2401,57,Male,38.3,4,No,Southeast,149,153,8425.22,Old Adults,High stage 2,Obese,Normal
+PT2402,38,Male,34.6,2,Yes,Southwest,168,234,19046.04,Matured Adults,High stage 2,Obese,Elevated
+PT2196,31,Female,36.5,1,Yes,Southeast,102,297,18910.35,Adults,Normal,Obese,High
+PT2045,28,Female,27.9,4,No,Southeast,143,200,7343.84,Adults,High stage 2,Overweight,Normal
+PT2430,59,Female,0.0,2,No,Null,150,315,11000.42,Old Adults,High stage 2,Not Given,High
+PT2542,0,Male,21.4,4,Yes,Southwest,93,0,18323.61,No Age,Normal,Healthy Weight,Not Given
+PT2488,66,Male,34.1,0,No,Northeast,136,255,7423.16,Old Adults,High stage 1,Obese,High
+PT2189,58,Male,23.4,3,No,Northeast,91,252,9266.98,Old Adults,Normal,Healthy Weight,High
+PT2107,24,Male,17.3,0,Yes,Southwest,105,293,18630.81,Young Adults,Normal,Underweight,High
+PT2308,22,Male,30.4,0,No,Southeast,178,237,7385.66,Young Adults,High stage 2,Obese,Elevated
+PT2099,44,Female,34.5,0,Yes,Northwest,153,315,20530.05,Matured Adults,High stage 2,Obese,High
+PT2179,68,Female,44.0,0,Yes,Southeast,163,190,22091.19,Old Adults,High stage 2,Obese,Normal
+PT2474,28,Male,26.8,0,Yes,Northeast,155,298,18299.68,Adults,High stage 2,Overweight,High
+PT2409,75,Female,41.1,1,Yes,Northeast,134,212,20340.67,Old Adults,High stage 1,Obese,Elevated
+PT2199,34,Male,26.5,0,Yes,Northeast,143,257,0.00,Adults,High stage 2,Overweight,High
+PT2266,0,Male,25.2,1,No,Northeast,157,0,7819.46,No Age,High stage 2,Overweight,Not Given
+PT2370,54,Female,0.0,4,Yes,Northeast,142,168,21405.00,Old Adults,High stage 2,Not Given,Normal
+PT2180,31,Female,21.9,1,Yes,Northeast,152,293,20524.80,Adults,High stage 2,Healthy Weight,High
+PT2082,35,Female,30.3,1,Yes,Southwest,93,0,18568.12,Adults,Normal,Obese,Not Given
+PT2016,27,Female,34.8,0,No,Northwest,123,222,3950.28,Adults,Elevated,Obese,Elevated
+PT2572,22,Male,15.4,0,Yes,Null,161,178,18791.34,Young Adults,High stage 2,Underweight,Normal
+PT2132,47,Female,18.9,0,Yes,Northwest,172,251,18751.09,Old Adults,High stage 2,Healthy Weight,High
+PT2561,66,Female,37.6,0,Yes,Northeast,93,184,20605.93,Old Adults,Normal,Obese,Normal
+PT2139,58,Male,34.5,2,Yes,Northwest,144,249,22546.53,Old Adults,High stage 2,Obese,High
+PT2209,28,Male,41.7,4,Yes,Southeast,115,276,20680.38,Adults,Normal,Obese,High
+PT2264,25,Male,0.0,2,No,Southeast,120,210,4898.69,Young Adults,Normal,Not Given,Elevated
+PT2477,34,Male,18.2,1,Yes,Northwest,153,219,18699.96,Adults,High stage 2,Underweight,Elevated
+PT2445,55,Female,0.0,1,No,Southeast,98,320,7721.39,Old Adults,Normal,Not Given,High
+PT2247,24,Male,34.0,0,No,Null,166,157,6274.76,Young Adults,High stage 2,Obese,Normal
+PT2281,42,Female,27.6,4,Yes,Northeast,140,163,19786.72,Matured Adults,High stage 2,Overweight,Normal
+PT2526,69,Null,25.8,5,Yes,Northeast,105,233,19653.18,Old Adults,Normal,Overweight,Elevated
+PT2423,25,Male,25.6,3,Yes,Southeast,117,207,18380.20,Young Adults,Normal,Overweight,Elevated
+PT2254,53,Male,40.1,0,Yes,Southwest,97,175,17990.39,Old Adults,Normal,Obese,Normal
+PT2383,57,Male,17.3,2,Yes,Northwest,129,183,18755.67,Old Adults,Elevated,Underweight,Normal
+PT2316,28,Male,23.0,0,Yes,Northeast,134,199,16629.52,Adults,High stage 1,Healthy Weight,Normal
