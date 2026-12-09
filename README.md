@@ -41,7 +41,18 @@ Both the raw and cleaned datasets are included in this repository to demonstrate
 
 Power BI was used to develop an interactive dashboard exploring insurance expenditure across different patient characteristics.
 
-DAX was used to create analytical measures supporting key performance indicators and dashboard calculations.
+DAX (Data Analysis Expressions):
+
+Created calculated columns to categorise patient information for analysis and visualisation, including:
+
+* Age group: Categorised patients into different age brackets.
+* BP category: Grouped patients according to blood pressure levels.
+* BMI category: Classified patients into BMI categories.
+* Cholesterol category: Grouped patients according to cholesterol levels.
+
+These calculated columns enabled more meaningful comparisons of insurance costs across different patient characteristics.
+
+Also created DAX measures to calculate key performance indicators used in the dashboard, including total patients, total insurance costs and average insurance costs.
 
 The analysis explored:
 
